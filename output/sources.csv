@@ -1,0 +1,278 @@
+ticker,company_name,country,document_type,fiscal_year,filing_date,source,URL
+RDDT,Reddit,United States,10-K,2025,2026-02-06,EDGAR,not logged
+ROKU,"Roku, Inc.",United States,10-K,2025,2026-02-13,EDGAR,not logged
+OMC,Omnicom Group,United States,10-K,2025,2026-02-20,EDGAR,not logged
+MTCH,Match Group,United States,10-K,2025,2026-02-26,EDGAR,not logged
+ETSY,Etsy,United States,10-K,2025,2026-02-19,EDGAR,not logged
+DUOL,Duolingo,United States,10-K,2025,2026-02-27,EDGAR,not logged
+LTH,"Life Time Group Holdings, Inc.",United States,10-K,2025,2026-02-24,EDGAR,not logged
+ABNB,Airbnb,United States,10-K,2025,2026-02-12,EDGAR,not logged
+WSM,"Williams-Sonoma, Inc.",United States,10-K,2026,2026-03-26,EDGAR,not logged
+BBY,Best Buy,United States,10-K,2026,2026-03-18,EDGAR,not logged
+VSXY,Victoria's Secret,United States,10-K,2026,2026-03-20,EDGAR,not logged
+DECK,Deckers Brands,United States,10-K,2026,2026-05-22,EDGAR,not logged
+ANF,Abercrombie & Fitch,United States,10-K,2026,2026-03-26,EDGAR,not logged
+M,Macy's,United States,10-K,2026,2026-03-27,EDGAR,not logged
+CAKE,"The Cheesecake Factory, Inc.",United States,10-K,2025,2026-02-23,EDGAR,not logged
+HRB,H&R Block,United States,10-K,2026,2026-08-14,EDGAR,not logged
+KMX,"CarMax, Inc.",United States,10-K,2026,2026-04-15,EDGAR,not logged
+EAT,Brinker International,United States,10-K,2026,2026-08-19,EDGAR,not logged
+SN,SharkNinja,United States,10-K,2025,2026-03-02,EDGAR,not logged
+PAG,Penske Automotive Group,United States,10-K,2025,2026-02-27,EDGAR,not logged
+SJM,J.M. Smucker Company (The),United States,10-K,2026,2026-06-09,EDGAR,not logged
+CART,Maplebear Inc.,United States,10-K,2025,2026-02-26,EDGAR,not logged
+KDP,Keurig Dr Pepper,United States,10-K,2025,2026-02-24,EDGAR,not logged
+KDP,Keurig Dr Pepper,United States,sustainability report,2026,not logged,company site,https://www.keurigdrpepper.com/wp-content/uploads/2026/06/impact-report.pdf
+ELF,e.l.f. Beauty,United States,10-K,2026,2026-05-21,EDGAR,not logged
+ADM,Archer Daniels Midland,United States,10-K,2025,2026-02-17,EDGAR,not logged
+MNST,Monster Beverage,United States,10-K,2025,2026-02-27,EDGAR,not logged
+MO,Altria,United States,10-K,2025,2026-02-25,EDGAR,not logged
+PM,Philip Morris International,United States,10-K,2025,2026-02-06,EDGAR,not logged
+DVN,Devon Energy,United States,10-K,2025,2026-02-18,EDGAR,not logged
+MPC,Marathon Petroleum,United States,10-K,2025,2026-02-26,EDGAR,not logged
+OVV,Ovintiv,United States,10-K,2025,2026-02-23,EDGAR,not logged
+KNTK,"Kinetik Holdings, Inc.",United States,10-K,2025,2026-02-26,EDGAR,not logged
+CVI,"CVR Energy, Inc.",United States,10-K,2025,2026-02-18,EDGAR,not logged
+DINO,HF Sinclair,United States,10-K,2025,2026-02-27,EDGAR,not logged
+INSW,"International Seaways, Inc.",United States,10-K,2025,2026-02-26,EDGAR,not logged
+COP,ConocoPhillips,United States,10-K,2025,2026-02-17,EDGAR,not logged
+PSX,Phillips 66,United States,10-K,2025,2026-02-20,EDGAR,not logged
+VLO,Valero Energy,United States,10-K,2025,2026-02-25,EDGAR,not logged
+VLO,Valero Energy,United States,sustainability report,2025,not logged,company site,https://www.valero.com/sites/default/files/valero-documents/2025-08/2025%20GPR%20FINAL%20DIGITAL%20Pages.pdf
+XOM,ExxonMobil,United States,10-K,2025,2026-02-18,EDGAR,not logged
+APA,APA Corporation,United States,10-K,2025,2026-02-26,EDGAR,not logged
+CHRD,Chord Energy,United States,10-K,2025,2026-02-26,EDGAR,not logged
+EOG,EOG Resources,United States,10-K,2025,2026-02-24,EDGAR,not logged
+SM,SM Energy Company,United States,10-K,2025,2026-02-26,EDGAR,not logged
+CVX,Chevron Corporation,United States,10-K,2025,2026-02-24,EDGAR,not logged
+PBF,PBF Energy,United States,10-K,2025,2026-02-12,EDGAR,not logged
+PR,Permian Resources,United States,10-K,2025,2026-02-26,EDGAR,not logged
+CBC,"Central Bancompany, Inc.",United States,10-K,2025,2026-03-25,EDGAR,not logged
+FDS,FactSet,United States,10-K,2025,2025-10-22,EDGAR,not logged
+PNFP,Pinnacle Financial Partners,United States,10-K,2025,2026-03-02,EDGAR,not logged
+VCTR,"Victory Capital Holdings, Inc.",United States,10-K,2025,2026-02-26,EDGAR,not logged
+CRBG,Corebridge Financial,United States,10-K,2025,2026-02-11,EDGAR,not logged
+JXN,"Jackson Financial, Inc.",United States,10-K,2025,2026-02-24,EDGAR,not logged
+MET,MetLife,United States,10-K,2025,2026-02-19,EDGAR,not logged
+AMG,Affiliated Managers Group,United States,10-K,2025,2026-02-17,EDGAR,not logged
+COF,Capital One,United States,10-K,2025,2026-02-19,EDGAR,not logged
+GPN,Global Payments,United States,10-K,2025,2026-02-20,EDGAR,not logged
+SEIC,SEI Investments Company,United States,10-K,2025,2026-02-23,EDGAR,not logged
+BMNR,"Bitmine Immersion Technologies, Inc.",United States,10-K,2025,2025-11-21,EDGAR,not logged
+DOCS,Doximity,United States,10-K,2026,2026-05-19,EDGAR,not logged
+CNC,Centene Corporation,United States,10-K,2025,2026-02-17,EDGAR,not logged
+THC,Tenet Health,United States,10-K,2025,2026-02-17,EDGAR,not logged
+ELV,Elevance Health,United States,10-K,2025,2026-02-06,EDGAR,not logged
+MCK,McKesson,United States,10-K,2026,2026-05-08,EDGAR,not logged
+ABBV,AbbVie,United States,10-K,2025,2026-02-20,EDGAR,not logged
+AMRX,Amneal Pharmaceuticals,United States,10-K,2025,2026-02-27,EDGAR,not logged
+A,Agilent Technologies,United States,10-K,2025,2025-12-22,EDGAR,not logged
+BIIB,Biogen,United States,10-K,2025,2026-02-06,EDGAR,not logged
+CI,Cigna,United States,10-K,2025,2026-02-26,EDGAR,not logged
+DVA,DaVita,United States,10-K,2025,2026-02-11,EDGAR,not logged
+EXEL,Exelixis,United States,10-K,2026,2026-02-10,EDGAR,not logged
+HALO,Halozyme,United States,10-K,2025,2026-02-17,EDGAR,not logged
+HUM,Humana,United States,10-K,2025,2026-02-19,EDGAR,not logged
+ILMN,"Illumina, Inc.",United States,10-K,2025,2026-02-12,EDGAR,not logged
+ILMN,"Illumina, Inc.",United States,sustainability report,2025,not logged,company site,https://emea.illumina.com/content/dam/illumina-marketing/documents/company/2025-cr-report/illumina-2025-cr-report-en.pdf
+OSCR,"Oscar Health, Inc.",United States,10-K,2025,2026-02-13,EDGAR,not logged
+WAT,Waters Corporation,United States,10-K,2025,2026-02-23,EDGAR,not logged
+ALKS,Alkermes plc,United States,10-K,2025,2026-02-25,EDGAR,not logged
+AVTR,Avantor,United States,10-K,2025,2026-02-11,EDGAR,not logged
+DXCM,Dexcom,United States,10-K,2025,2026-02-12,EDGAR,not logged
+MRK,Merck & Co.,United States,10-K,2025,2026-02-24,EDGAR,not logged
+NTRA,"Natera, Inc.",United States,10-K,2025,2026-02-27,EDGAR,not logged
+CHE,Chemed Corp.,United States,10-K,2025,2026-02-27,EDGAR,not logged
+CRL,Charles River Laboratories,United States,10-K,2025,2026-02-18,EDGAR,not logged
+IQV,IQVIA,United States,10-K,2025,2026-02-17,EDGAR,not logged
+LGND,"Ligand Pharmaceuticals, Inc.",United States,10-K,2025,2026-02-27,EDGAR,not logged
+MEDP,Medpace,United States,10-K,2025,2026-02-10,EDGAR,not logged
+MEDP,Medpace,United States,sustainability report,2026,not logged,company site,https://www.medpace.com/careers/wp-content/uploads/sites/2/2026/02/Medpace_Corporate_Responsibility_Report-2025-2026_020526.pdf
+MRNA,Moderna,United States,10-K,2025,2026-02-20,EDGAR,not logged
+MTD,Mettler Toledo,United States,10-K,2025,2026-02-06,EDGAR,not logged
+RGEN,Repligen,United States,10-K,2025,2026-02-26,EDGAR,not logged
+TMO,Thermo Fisher Scientific,United States,10-K,2025,2026-02-26,EDGAR,not logged
+WST,West Pharmaceutical Services,United States,10-K,2025,2026-02-17,EDGAR,not logged
+RPRX,Royalty Pharma plc,United States,10-K,2025,2026-02-11,EDGAR,not logged
+RPRX,Royalty Pharma plc,United States,sustainability report,2026,not logged,company site,https://www.royaltypharma.com/wp-content/uploads/2026/04/RP_CRR-2025.pdf
+RVTY,Revvity,United States,10-K,2025,2026-02-24,EDGAR,not logged
+RVTY,Revvity,United States,sustainability report,2026,not logged,company site,https://resources.revvity.com/pdfs/2026-impact-report.pdf
+TGTX,"TG Therapeutics, Inc.",United States,10-K,2025,2026-02-27,EDGAR,not logged
+HAE,Haemonetics,United States,10-K,2026,2026-05-20,EDGAR,not logged
+INCY,Incyte,United States,10-K,2025,2026-02-10,EDGAR,not logged
+PTGX,"Protagonist Therapeutics, Inc.",United States,10-K,2025,2026-02-25,EDGAR,not logged
+VTRS,Viatris,United States,10-K,2025,2026-02-26,EDGAR,not logged
+CAH,Cardinal Health,United States,10-K,2026,2026-08-11,EDGAR,not logged
+KYMR,"Kymera Therapeutics, Inc.",United States,10-K,2025,2026-02-26,EDGAR,not logged
+TWST,Twist Bioscience Corporation,United States,10-K,2025,2025-11-17,EDGAR,not logged
+LNTH,Lantheus Holdings,United States,10-K,2025,2026-02-26,EDGAR,not logged
+CAI,"Caris Life Sciences, Inc.",United States,10-K,2025,2026-03-03,EDGAR,not logged
+VEEV,Veeva Systems,United States,10-K,2026,2026-03-20,EDGAR,not logged
+CORT,Corcept Therapeutics,United States,10-K,2025,2026-02-24,EDGAR,not logged
+GH,"Guardant Health, Inc.",United States,10-K,2025,2026-02-19,EDGAR,not logged
+LLY,Lilly (Eli),United States,10-K,2025,2026-02-12,EDGAR,not logged
+TXG,"10x Genomics, Inc.",United States,10-K,2025,2026-02-13,EDGAR,not logged
+HNGE,"Hinge Health, Inc.",United States,10-K,2025,2026-03-03,EDGAR,not logged
+IOVA,"Iovance Biotherapeutics, Inc.",United States,10-K,2025,2026-02-24,EDGAR,not logged
+KOD,Kodiak Sciences Inc.,United States,10-K,2025,2026-03-31,EDGAR,not logged
+ADP,Automatic Data Processing,United States,10-K,2026,2026-08-05,EDGAR,not logged
+EXLS,EXL Service,United States,10-K,2025,2026-02-24,EDGAR,not logged
+PAYC,Paycom,United States,10-K,2025,2026-02-19,EDGAR,not logged
+G,Genpact,United States,10-K,2025,2026-02-26,EDGAR,not logged
+PAYX,Paychex,United States,10-K,2026,2026-07-17,EDGAR,not logged
+LYFT,"Lyft, Inc.",United States,10-K,2025,2026-02-11,EDGAR,not logged
+PCTY,Paylocity,United States,10-K,2026,2026-08-05,EDGAR,not logged
+ALSN,Allison Transmission,United States,10-K,2025,2026-02-24,EDGAR,not logged
+WTS,Watts Water Technologies,United States,10-K,2025,2026-02-23,EDGAR,not logged
+EXPD,Expeditors International,United States,10-K,2025,2026-02-25,EDGAR,not logged
+FIX,Comfort Systems USA,United States,10-K,2025,2026-02-19,EDGAR,not logged
+IESC,IES Holdings,United States,10-K,2025,2025-11-21,EDGAR,not logged
+MATX,"Matson, Inc.",United States,10-K,2025,2026-02-27,EDGAR,not logged
+MSM,MSC Industrial Direct,United States,10-K,2025,2025-10-23,EDGAR,not logged
+STRL,Sterling Infrastructure,United States,10-K,2025,2026-02-26,EDGAR,not logged
+ARXS,"Arxis, Inc.",United States,S-1,2025,2026-10-13,EDGAR,not logged
+MLI,Mueller Industries,United States,10-K,2025,2026-02-25,EDGAR,not logged
+ADBE,Adobe Inc.,United States,10-K,2025,2026-01-15,EDGAR,not logged
+NVDA,Nvidia,United States,10-K,2026,2026-02-25,EDGAR,not logged
+NVDA,Nvidia,United States,sustainability report,2026,not logged,company site,https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf
+AAPL,Apple Inc.,United States,10-K,2025,2025-10-31,EDGAR,not logged
+MSFT,Microsoft,United States,10-K,2026,2026-07-29,EDGAR,not logged
+AMD,Advanced Micro Devices,United States,10-K,2025,2026-02-04,EDGAR,not logged
+BOX,"Box, Inc.",United States,10-K,2026,2026-03-09,EDGAR,not logged
+APPF,AppFolio,United States,10-K,2025,2026-02-05,EDGAR,not logged
+NTAP,NetApp,United States,10-K,2026,2026-06-05,EDGAR,not logged
+STX,Seagate Technology,United States,10-K,2026,2026-08-04,EDGAR,not logged
+STX,Seagate Technology,United States,sustainability report,2025,not logged,company site,https://www.seagate.com/content/dam/seagate/assets/sustainability/files/seagate-fy2025-sustainability-report.pdf
+TWLO,Twilio,United States,10-K,2025,2026-02-24,EDGAR,not logged
+CRWD,CrowdStrike,United States,10-K,2026,2026-03-05,EDGAR,not logged
+DELL,Dell Technologies,United States,10-K,2026,2026-03-16,EDGAR,not logged
+HPQ,HP Inc.,United States,10-K,2025,2025-12-10,EDGAR,not logged
+SAIL,"SailPoint, Inc.",United States,10-K,2026,2026-03-19,EDGAR,not logged
+SNDK,Sandisk,United States,10-K,2026,2026-08-17,EDGAR,not logged
+CRM,Salesforce,United States,10-K,2026,2026-03-02,EDGAR,not logged
+FTNT,Fortinet,United States,10-K,2025,2026-02-25,EDGAR,not logged
+MU,Micron Technology,United States,10-K,2026,2026-10-09,EDGAR,not logged
+WDAY,"Workday, Inc.",United States,10-K,2026,2026-03-06,EDGAR,not logged
+FFIV,"F5, Inc.",United States,10-K,2025,2025-11-25,EDGAR,not logged
+DOCU,Docusign,United States,10-K,2026,2026-03-18,EDGAR,not logged
+ZBRA,Zebra Technologies,United States,10-K,2025,2026-02-12,EDGAR,not logged
+ZETA,Zeta Global Holdings Corp.,United States,10-K,2025,2026-02-25,EDGAR,not logged
+DT,Dynatrace,United States,10-K,2026,2026-05-20,EDGAR,not logged
+DT,Dynatrace,United States,sustainability report,2025,not logged,company site,https://assets.dynatrace.com/global/company/esg/dynatrace-2025-sustainability-report.pdf
+HPE,Hewlett Packard Enterprise,United States,10-K,2025,2025-12-18,EDGAR,not logged
+MANH,Manhattan Associates,United States,10-K,2025,2026-02-04,EDGAR,not logged
+NTNX,Nutanix,United States,10-K,2026,2026-09-18,EDGAR,not logged
+OKTA,"Okta, Inc.",United States,10-K,2026,2026-03-05,EDGAR,not logged
+PANW,Palo Alto Networks,United States,10-K,2026,2026-09-10,EDGAR,not logged
+PI,"Impinj, Inc.",United States,10-K,2025,2026-02-09,EDGAR,not logged
+P,Everpure,United States,10-K,2026,2026-03-25,EDGAR,not logged
+QLYS,Qualys,United States,10-K,2025,2026-02-20,EDGAR,not logged
+RNG,"RingCentral, Inc.",United States,10-K,2025,2026-02-27,EDGAR,not logged
+VRNS,"Varonis Systems, Inc.",United States,10-K,2025,2026-02-04,EDGAR,not logged
+WDC,Western Digital,United States,10-K,2026,2026-08-14,EDGAR,not logged
+ACN,Accenture,United States,10-K,2026,2026-10-16,EDGAR,not logged
+DBX,Dropbox,United States,10-K,2025,2026-02-20,EDGAR,not logged
+MRVL,Marvell Technology,United States,10-K,2026,2026-03-11,EDGAR,not logged
+MRVL,Marvell Technology,United States,sustainability report,2025,not logged,company site,https://www.marvell.com/content/dam/marvell/en/company/assets/marvell-sustainability-report-fy25.pdf
+NTSK,"Netskope, Inc.",United States,10-K,2026,2026-03-31,EDGAR,not logged
+CVLT,CommVault Systems,United States,10-K,2026,2026-05-11,EDGAR,not logged
+FROG,JFrog Ltd.,United States,10-K,2025,2026-02-13,EDGAR,not logged
+GTLB,GitLab Inc.,United States,10-K,2026,2026-03-17,EDGAR,not logged
+NOW,ServiceNow,United States,10-K,2025,2026-01-29,EDGAR,not logged
+PTC,PTC Inc.,United States,10-K,2025,2025-11-21,EDGAR,not logged
+RAL,Ralliant Corp,United States,10-K,2025,2026-02-26,EDGAR,not logged
+RBRK,Rubrik Inc. Class A Common Stock,United States,10-K,2026,2026-03-19,EDGAR,not logged
+SNX,TD Synnex,United States,10-K,2025,2026-01-27,EDGAR,not logged
+S,"SentinelOne, Inc.",United States,10-K,2026,2026-03-19,EDGAR,not logged
+ZS,"Zscaler, Inc.",United States,10-K,2026,2026-09-03,EDGAR,not logged
+MXL,"MaxLinear, Inc.",United States,10-K,2025,2026-01-29,EDGAR,not logged
+SAIC,Science Applications Intl Corp,United States,10-K,2026,2026-03-16,EDGAR,not logged
+SNOW,Snowflake Inc.,United States,10-K,2026,2026-03-20,EDGAR,not logged
+QCOM,Qualcomm,United States,10-K,2025,2025-11-05,EDGAR,not logged
+NAVN,"Navan, Inc.",United States,10-K,2026,2026-04-02,EDGAR,not logged
+PLTR,Palantir Technologies,United States,10-K,2025,2026-02-17,EDGAR,not logged
+SWKS,Skyworks Solutions,United States,10-K,2025,2025-11-07,EDGAR,not logged
+DDOG,Datadog,United States,10-K,2025,2026-02-18,EDGAR,not logged
+ALAB,"Astera Labs, Inc.",United States,10-K,2025,2026-02-20,EDGAR,not logged
+SCCO,Southern Copper Corporation,United States,10-K,2025,2026-02-27,EDGAR,not logged
+SXT,Sensient Technologies,United States,10-K,2025,2026-02-13,EDGAR,not logged
+CTVA,Corteva,United States,10-K,2025,2026-02-12,EDGAR,not logged
+CDE,Coeur Mining,United States,10-K,2025,2026-02-18,EDGAR,not logged
+NEU,NewMarket Corporation,United States,10-K,2025,2026-02-12,EDGAR,not logged
+STLD,Steel Dynamics,United States,10-K,2025,2026-02-27,EDGAR,not logged
+CF,CF Industries,United States,10-K,2025,2026-02-25,EDGAR,not logged
+CF,CF Industries,United States,sustainability report,2024,not logged,company site,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2024_cf-industries_corporate-stewardship-report.pdf
+NEM,Newmont,United States,10-K,2025,2026-02-19,EDGAR,not logged
+NUE,Nucor,United States,10-K,2025,2026-02-25,EDGAR,not logged
+RS,"Reliance, Inc.",United States,10-K,2025,2026-02-26,EDGAR,not logged
+HST,Host Hotels & Resorts,United States,10-K,2025,2026-02-25,EDGAR,not logged
+HST,Host Hotels & Resorts,United States,sustainability report,2026,not logged,company site,https://www.hosthotels.com/-/media/HostHotels/Files/DownloadLinksAssets/CR-Highlights/Host_Hotels_Resorts_Inc_2026_Corporate_Responsibility_Report.pdf
+VNO,Vornado Realty Trust,United States,10-K,2025,2026-02-09,EDGAR,not logged
+CEG,Constellation Energy,United States,10-K,2025,2026-02-24,EDGAR,not logged
+UGI,UGI Corp,United States,10-K,2025,2025-11-21,EDGAR,not logged
+NFG,National Fuel Gas,United States,10-K,2025,2025-11-21,EDGAR,not logged
+NFG,National Fuel Gas,United States,sustainability report,2024,not logged,company site,https://www.nationalfuel.com/wp-content/uploads/documents/NFG-CRR24-Full-FINAL.pdf
+ALSYDB.CO,AL Sydbank A/S,Denmark,annual report,2025,not logged,exchange site,https://attachment.news.eu.nasdaq.com/a636006377807c5474acd3b1ab00500e5
+DANSKE.CO,Danske Bank,Denmark,annual report,2025,not logged,company site,https://danskebank.com/-/media/danske-bank-com/file-cloud/2026/2/annual-report-2025.pdf?rev=16af459cfa094b8ab365a911a324f7f2
+DJUR.CO,Djurslands Bank A/S,Denmark,annual report,2025,not logged,exchange site,https://attachment.news.eu.nasdaq.com/a610db5d4df88710ac547817939aacd8f
+JYSK.CO,Jyske Bank,Denmark,annual report,2025,not logged,exchange site,https://attachment.news.eu.nasdaq.com/a11687649947912d72fafbdc8f0845e19
+CHEMM.CO,ChemoMetec,Denmark,annual report,2025,not logged,exchange site,https://attachment.news.eu.nasdaq.com/a772ca2d52624dd57c81a282b8e1fb8aa
+BAVA.CO,Bavarian Nordic,Denmark,annual report,2025,not logged,company site,https://www.bavarian-nordic.com/media/380028/bn_annual_report_2025.pdf
+GMAB,Genmab,Denmark,20-F,2025,not logged,EDGAR,https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/gmab-20251231_d2.htm
+ZEAL.CO,Zealand Pharma,Denmark,annual report,2025,not logged,company site,https://www.zealandpharma.com/media/2oeew4jl/zealand-pharma-annual-report-2025.pdf
+DEMANT.CO,Demant,Denmark,annual report,2025,not logged,company site,https://assets-we.cas.dgs.com/-/media/demant/shared/new-library-2022/financial-reports/annual-report-english/demant-annual-report-2025.pdf?la=en&rev=AE32&hash=F68551D4B2CB09858AD389A748D55FF6
+HLUN-B.CO,Lundbeck,Denmark,annual report,2025,not logged,company site,https://www.lundbeck.com/content/dam/lundbeck-com/masters/global-site/annual-reporting/2025/Lundbeck_Annual_Report_2025.pdf
+NTG.CO,NTG Nordic Transport Group A/S,Denmark,annual report,2025,not logged,exchange site,https://attachment.news.eu.nasdaq.com/a35279cd1e1c3779db793f83af61e92e8
+MAERSK-B.CO,Maersk,Denmark,annual report,2025,not logged,exchange site,https://attachment.news.eu.nasdaq.com/aa5bc3ccc5e259aa01dbe8bff4f0995b1
+DNORD.CO,D/S Norden,Denmark,annual report,2025,not logged,exchange site,https://attachment.news.eu.nasdaq.com/ac6824c31a47a615477d702aedbbdb9ad
+VWS.CO,Vestas Wind Systems,Denmark,annual report,2025,not logged,company site,https://www.vestas.com/content/dam/vestas-com/global/en/investor/reports-and-presentations/financial/2025/fy-2025/Vestas%20Annual%20Report%202025.pdf.coredownload.inline.pdf
+SOON.SW,Sonova,Switzerland,annual report,2025,not logged,company site,https://www.sonova.com/wp-content/uploads/2026/05/01_Sonova_AR_25-26_Full_Report_en.pdf
+STMN.SW,Straumann,Switzerland,annual report,2025,not logged,company site,https://www.straumann.com/content/dam/media-center/group/en/documents/annual-report/2025/Straumann_AR25.pdf
+ALC,Alcon,Switzerland,20-F,2025,not logged,EDGAR,https://www.sec.gov/Archives/edgar/data/1167379/000116737926000014/alc-20251231.htm
+GALD.SW,Galderma Group,Switzerland,annual report,2025,not logged,company site,https://www.galderma.com/sites/default/files/2026-03/galderma_ar_2025_consolidated-doc_8b_260304_-_full.pdf
+LONN.SW,Lonza,Switzerland,annual report,2025,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/LJE7WPRJD5EBVAED/881490_Lonza%20Annual%20Report%202025.pdf
+SDZ.SW,Sandoz Group,Switzerland,annual report,2025,not logged,company site,https://sandoz-com.cms.sandoz.com/sites/default/files/Media%20Documents/Sandoz%20Integrated%20Annual%20Report%202025.pdf
+BEAN.SW,BELIMO Holding,Switzerland,annual report,2025,not logged,company site,https://report.belimo.com/ar25/app/uploads/Annual-Report-2025.pdf
+SCHN.SW,Schindler Group,Switzerland,annual report,2025,not logged,company site,https://group.schindler.com/content/dam/website/group/docs/investors/2025/2025-schindler-fy-group-review-en.pdf/_jcr_content/renditions/original./2025-schindler-fy-group-review-en.pdf
+ACLN.SW,Accelleron Industries,Switzerland,annual report,2025,not logged,company site,https://accelleron.com/content/dam/accelleronind/documents/investors/accelleron-annual-report-2025.pdf
+GEBN.SW,Geberit,Switzerland,annual report,2025,not logged,company site,https://reports.geberit.com/annual-report/2025/_assets/downloads/geberit-ar25-en-entire.pdf
+DSFIR.AS,DSM-Firmenich,Switzerland,annual report,2025,not logged,company site,https://annualreport.dsm-firmenich.com/2025/_assets/downloads/entire-dsmfirmenich-iar25.pdf
+GIVN.SW,Givaudan,Switzerland,annual report,2025,not logged,company site,https://www.givaudan.com/file/1366761/download
+SIKA.SW,Sika,Switzerland,annual report,2025,not logged,company site,https://www.sika.com/dam/dms/corporate/media/glo-ar-25-annual-report.pdf
+2887.TW,TS Financial Holding (formerly Taishin Financial Holdings),Taiwan,annual report,2025,not logged,exchange site,https://doc.twse.com.tw/pdf/2025_2887_20260612FE4_20261024_001741.pdf
+2883.TW,KGI Financial Holding,Taiwan,annual report,2025,not logged,exchange site,https://doc.twse.com.tw/pdf/2025_2883_20260612FE4_20261024_002419.pdf
+2881.TW,Fubon Financial,Taiwan,annual report,2025,not logged,exchange site,https://doc.twse.com.tw/pdf/2025_2881_20260612FE4_20261024_002816.pdf
+2890.TW,Sinopac Financial Holdings,Taiwan,annual report,2025,not logged,exchange site,https://doc.twse.com.tw/pdf/2025_2890_20260526FE4_20261024_014510.pdf
+2884.TW,E.SUN Financial Holding,Taiwan,annual report,2025,not logged,company site,https://www.esunbank.com/en/-/media/ESUNFHC/Files/Investor-Relations/About-ESUN/Annual-Reports/Annual-Reports-FHC/esunfhc_annual_2025
+2885.TW,Yuanta Financial Holding,Taiwan,annual report,2025,not logged,company site,https://www.yuanta.com/Files/970ac88b-be51-4dbd-8070-c3c680efcebe/YFH2025_E.pdf
+3443.TW,Global Unichip Corp.,Taiwan,annual report,2025,not logged,company site,https://www.guc-asic.com/upload/2026_04_16/8_202604161551145dnuwxrHk5.pdf
+2408.TW,Nanya Technology,Taiwan,annual report,2025,not logged,exchange site,https://doc.twse.com.tw/pdf/2025_2408_20260521FE4_20261024_003738.pdf
+3008.TW,Largan Precision,Taiwan,annual report,2025,not logged,company site,https://www.largan.com.tw/en/tool-download/page_en_size/file/204/2025%20Company%20Annual%20Report
+2395.TW,Advantech,Taiwan,annual report,2025,not logged,exchange site,https://doc.twse.com.tw/pdf/2025_2395_20260529FE4_20261024_015050.pdf
+2454.TW,MediaTek,Taiwan,annual report,2025,not logged,company site,https://www.mediatek.com/hubfs/728015/MediaTek%20Assets/Pdfs/Annual%20Reports/2025-English-Annual-Report.pdf
+3481.TW,Innolux,Taiwan,annual report,2025,not logged,exchange site,https://doc.twse.com.tw/pdf/2025_3481_20260527FE4_20261024_015318.pdf
+2357.TW,ASUS,Taiwan,annual report,2025,not logged,company site,https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf
+3034.TW,Novatek Microelectronics,Taiwan,annual report,2025,not logged,company site,https://www.novatek.com.tw/upload/website/_2025 Annual Report_e_26050614_856.pdf
+TLK,Telkom Indonesia,Indonesia,20-F,2025,not logged,EDGAR,https://www.sec.gov/Archives/edgar/data/1001807/000110465926062051/tmb-20251231x20f.htm
+DNET.JK,Indoritel,Indonesia,annual report,2025,not logged,company site,https://www.indoritel.co.id/storage/files/pdf/AR%20Indoritel%202025_%20ok%20_1777368195.pdf
+EMTK.JK,Elang Mahkota Teknologi,Indonesia,annual report,2025,not logged,company site,https://cms.emtek.co.id/media/annual_report_attachment_en/gcib/AR-EMTEK-2025.pdf
+GGRM.JK,Gudang Garam,Indonesia,annual report,2025,not logged,company site,https://www.gudanggaramtbk.com/media/uploads/files/GGRM_AR_2025_FINAL.pdf
+AALI.JK,Astra Agro Lestari,Indonesia,annual report,2025,not logged,company site,https://www.astra-agro.co.id/wp-content/uploads/2026/03/AR-2025-AALI-web.pdf
+INDF.JK,Indofood,Indonesia,annual report,2025,not logged,company site,https://www.indofood.com/uploads/annual/AR_ISM_2025_web.pdf
+HMSP.JK,Sampoerna,Indonesia,annual report,2025,not logged,company site,https://www.sampoerna.com/content/dam/pmicom/affiliates/sampoerna/docs/annua-report-and-sustainability-report-2025.pdf
+BMRI.JK,Bank Mandiri,Indonesia,annual report,2025,not logged,company site,https://www.bankmandiri.co.id/documents/38265486/0/%5BFINAL+-+2904%5D+ANNUAL+REPORT+BMRI+2025+%281%29.pdf/da87ca86-a02b-f394-b2e4-1ff3f268c0ee?t=1777514285182
+BBNI.JK,Bank Negara Indonesia,Indonesia,annual report,2025,not logged,company site,https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/BNI-AR-2025-IND.pdf
+O39.SI,OCBC Bank,Singapore,annual report,2025,not logged,company site,https://www.ocbc.com/iwov-resources/sg/ocbc/gbc/pdf/investors/annual-reports/2025/2025-annual-report-en.pdf
+D05.SI,DBS Group,Singapore,annual report,2025,not logged,company site,https://www.dbs.com/annualreports/2025/i/pdf/dbs-ar-2025.pdf
+U11.SI,UOB,Singapore,annual report,2025,not logged,company site,https://www.uobgroup.com/investor-relations/assets/pdfs/investor/annual/uob-annual-report-2025.pdf
+S68.SI,Singapore Exchange,Singapore,annual report,2025,not logged,company site,https://links.sgx.com/FileOpen/2025_SGX_Annual_Report.ashx?App=Announcement&FileID=859054
+P15.SI,Pacific Century Regional Developments,Singapore,annual report,2025,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/44JTWA0DH7EZYK4P/881221_PCRDL_Annual%20Report%202025.pdf
+NS8U.SI,Hutchison Port Holdings Trust,Singapore,annual report,2025,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/NJVPQZT3VFNIX7HM/882457_HPHT%20AR2025%20SGX.pdf
+C6L.SI,Singapore Airlines,Singapore,annual report,2025,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/CBBHM38X24NO0DHG/894198_Annual%20Report%20FY2025-26.pdf
+S58.SI,SATS,Singapore,annual report,2026,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/KDUEMRFCNK9XYXB6/895114_SATS_Annual_Report_FY2026.pdf
+BN4.SI,Keppel,Singapore,annual report,2025,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/CMLEN559K1LSH1QR/880492_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf
+K71U.SI,Keppel REIT,Singapore,annual report,2025,not logged,company site,https://www.keppelreit.com/file/investor-relations/publications/annual-reports/keppel-reit-ar25.pdf
+C38U.SI,CapitaLand Integrated Commercial Trust,Singapore,annual report,2025,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/PY3VCKEQ8KS6R716/878885_2_CICT%20AR%202025_Final.pdf
+BUOU.SI,Frasers Logistics & Commercial Trust,Singapore,annual report,2025,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf
+BUOU.SI,Frasers Logistics & Commercial Trust,Singapore,sustainability report,2024,not logged,company site,https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers_flt/sustainability/FLCT-AR2024-Sustainability-Report.pdf
+A17U.SI,CapitaLand Ascendas REIT,Singapore,annual report,2025,not logged,exchange site,https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf
